@@ -1,5 +1,6 @@
 # **NOMBRE PROYECTO**
 
+[[https://github.com/mflores31/TestZen/blob/master/img/about.png]]
 
 # **OBJETIVO**
 
